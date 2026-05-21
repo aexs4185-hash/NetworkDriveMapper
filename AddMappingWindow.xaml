@@ -1,0 +1,48 @@
+<Window x:Class="NetworkDriveMapper.AddMappingWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="添加网络驱动器映射" Height="550" Width="550"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="25">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,20">
+            <TextBlock Text="显示名称" FontSize="14" FontWeight="Bold" Margin="0,0,0,8"/>
+            <TextBox x:Name="TxtName" Height="35" FontSize="13" Padding="8"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Margin="0,0,0,20">
+            <TextBlock Text="UNC 网络路径" FontSize="14" FontWeight="Bold" Margin="0,0,0,8"/>
+            <TextBox x:Name="TxtPath" Height="35" FontSize="13" Padding="8" Text="\\"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Margin="0,0,0,20">
+            <TextBlock Text="盘符" FontSize="14" FontWeight="Bold" Margin="0,0,0,8"/>
+            <ComboBox x:Name="CmbDrive" Height="35" FontSize="13" Padding="8"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3" Margin="0,0,0,20">
+            <TextBlock Text="用户名 (可选)" FontSize="14" FontWeight="Bold" Margin="0,0,0,8"/>
+            <TextBox x:Name="TxtUsername" Height="35" FontSize="13" Padding="8"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="4" Margin="0,0,0,20">
+            <TextBlock Text="密码 (可选)" FontSize="14" FontWeight="Bold" Margin="0,0,0,8"/>
+            <PasswordBox x:Name="TxtPassword" Height="35" FontSize="13" Padding="8"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom">
+            <Button x:Name="BtnCreate" Content="创建映射" Width="110" Height="40" Margin="5" Click="BtnCreate_Click" Background="#0066CC" Foreground="White" FontSize="13" FontWeight="Bold"/>
+            <Button x:Name="BtnCancel" Content="取消" Width="110" Height="40" Margin="5" Click="BtnCancel_Click" FontSize="13"/>
+        </StackPanel>
+    </Grid>
+</Window>
